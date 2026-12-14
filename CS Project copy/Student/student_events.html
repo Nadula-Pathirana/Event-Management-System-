@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Events | University of Colombo</title>
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f5f6fa;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* Navbar */
+    header {
+      background: #004080;
+      color: #fff;
+      padding: 10px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+    }
+
+    .header-right {
+      margin-right: 20px;
+    }
+    .header-left img {
+      width: 60px;
+      height: auto;
+      
+    }
+
+    .header-left h1 {
+      font-size: 22px;
+      margin-left: 20px;
+      
+    }
+    .header-right nav ul{
+      list-style: none;
+      font-size: 15px;
+      display: flex;
+      gap: 45px;
+    } 
+      
+
+    nav a { color: #fff; font-weight: bold; }
+
+    nav a:hover { text-decoration: underline; }
+
+    /* Dropdown */
+    .dropbtn {
+    background-color: #004080;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    border: none;
+    }
+
+    /* .dropdown {
+    position: relative;
+    display: inline-block;
+    } */
+
+    .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #004080;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    /* z-index: 1; */
+    }
+
+    .dropdown-content a {
+    color: rgb(255, 255, 255);
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    }
+
+    .dropdown:hover .dropdown-content {display: block;}
+
+    /* Section */
+    section {
+      padding: 50px 40px;
+      max-width: 1100px;
+      margin: 30px auto;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 26px;
+      color: #004080;
+    }
+
+    /* Events Grid */
+    .events {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .event-card {
+      background: #fff;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+
+    .event-card:hover { transform: translateY(-5px); }
+
+    .event-card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .event-card h3 {
+      font-size: 18px;
+      padding: 10px;
+      color: #004080;
+    }
+
+    .event-card p {
+      font-size: 14px;
+      color: #555;
+      padding: 0 10px 10px;
+    }
+
+    .event-card a {
+      display: inline-block;
+      margin: 10px 0 15px;
+      padding: 8px 15px;
+      background: #ff6600;
+      color: #fff;
+      border-radius: 5px;
+      font-size: 14px;
+    }
+
+    .event-card a:hover { background: #0ea1ce; }
+
+    /* Footer */
+    footer {
+      background: #004080;
+      color: #fff;
+      padding: 20px 40px;
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    footer p { margin: 5px 0; font-size: 14px; }
+    footer a { color: #ffcc00; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="header-left"><img src="../Images/uoc.png" alt="logo-uoc">
+      <h1>University of Colombo Event Management System</h1>
+    </div>
+    <div class="header-right">
+      <nav>
+       <ul>
+        <li><a href="student_home.html">Home</a></li>
+        <div class="dropdown">
+            <button class="dropbtn">Functions</button>
+            <div class="dropdown-content">
+              <a href="student_myevents.html">My Events</a>
+              <a href="student_events.html">Upcomming Events</a>
+            </div>
+        </div>
+          
+        <li><a href="help.html">Help</a></li>
+        <li><a href="../Guest/login.html">Login</a></li>
+       </ul>
+      </nav>
+    </div>
+    
+  </header>
+
+  <!-- Events Section -->
+  <section>
+    <h2>Upcoming Events for Students</h2>
+    <div class="events">
+      <div class="event-card">
+        <img src="img1.jpg" alt="Science Fair">
+        <h3>Science Fair 2025</h3>
+        <p>Date: 20 Aug 2025<br>Location: Science Auditorium</p>
+        <a href="student_event_details.html">See More</a>
+      </div>
+
+      <div class="event-card">
+        <img src="img1.jpg" alt="Sports Meet">
+        <h3>Sports Meet</h3>
+        <p>Date: 25 Aug 2025<br>Location: University Grounds</p>
+        <a href="student_event_details.html">See More</a>
+      </div>
+
+      <div class="event-card">
+        <img src="img1.jpg" alt="Freshers Welcome">
+        <h3>Freshers’ Welcome</h3>
+        <p>Date: 1 Sep 2025<br>Location: Main Hall</p>
+        <a href="student_event_details.html">See More</a>
+      </div>
+
+      <div class="event-card">
+        <img src="img1.jpg" alt="AI Workshop">
+        <h3>AI & Innovation Workshop</h3>
+        <p>Date: 10 Sep 2025<br>Location: IT Faculty Lab</p>
+        <a href="student_event_details.html">See More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 University of Colombo</p>
+    <p>Email: info@ucsc.cmb.ac.lk | Phone: +94 11 2581245</p>
+    <p><a href="student-dashboard.html">Dashboard</a> | <a href="#">My Events</a> | <a href="#">Profile</a> | <a href="login.html">Logout</a></p>
+  </footer>
+</body>
+</html>

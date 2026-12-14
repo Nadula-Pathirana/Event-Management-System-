@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help | University of Colombo Event Management System</title>
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: #f5f6fa;
+    }
+
+    a { text-decoration:none; color: inherit; }
+
+    /* Navbar */
+    header {
+      background: #004080;
+      color: #fff;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+    }
+
+    .header-left img {
+      width: 60px;
+      height: auto;
+    }
+
+    .header-left h1 {
+      font-size: 22px;
+      margin-left: 20px;
+    }
+
+    .header-right nav ul {
+      list-style: none;
+      display: flex;
+      gap: 45px;
+      font-size: 15px;
+    }
+
+    nav a { color: #fff; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+
+    /* Dropdown */
+    .dropbtn {
+    background-color: #004080;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    border: none;
+    }
+
+    /* .dropdown {
+    position: relative;
+    display: inline-block;
+    } */
+
+    .dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #004080;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    /* z-index: 1; */
+    }
+
+    .dropdown-content a {
+    color: rgb(255, 255, 255);
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    }
+
+    .dropdown:hover .dropdown-content {display: block;}
+
+    /* Section */
+    section {
+      padding: 50px 40px;
+      background: #fff;
+      margin: 30px auto;
+      max-width: 1000px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 26px;
+      color: #004080;
+    }
+
+    section p {
+      margin-bottom: 20px;
+      font-size: 16px;
+      text-align: justify;
+    }
+
+    ul { margin-left: 20px; margin-bottom: 20px; }
+    ul li { margin-bottom: 8px; font-size: 15px; }
+
+    .link-hover{
+        color: #2d6195e5;
+    }
+    .link-hover:hover {
+      color: #004080;
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background: #004080;
+      color: #fff;
+      padding: 20px 40px;
+      text-align: center;
+    }
+
+    footer p { margin: 5px 0; font-size: 14px; }
+    footer a { color: #ffcc00; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="header-left"><img src="../Images/uoc.png" alt="logo-uoc">
+      <h1>University of Colombo Event Management System</h1>
+    </div>
+    <div class="header-right">
+      <nav>
+       <ul>
+        <li><a href="student_home.html">Home</a></li>
+        <div class="dropdown">
+            <button class="dropbtn">Functions</button>
+            <div class="dropdown-content">
+              <a href="student_myevents.html">My Events</a>
+              <a href="student_events.html">Upcomming Events</a>
+            </div>
+        </div>
+          
+        <li><a href="help.html">Help</a></li>
+        <li><a href="../Guest/login.html">Login</a></li>
+       </ul>
+      </nav>
+    </div>
+    
+  </header>
+
+
+  <!-- Help Section -->
+  <section>
+    <h2>Help & User Guide</h2>
+    <p>
+      Welcome to the College Event Management System! This page will help you understand how to use the system as a guest, student, organiser, or admin.
+    </p>
+
+    <h2>For Guests</h2>
+    <ul>
+      <li>Browse <b>all upcoming events</b> on the <a class="link-hover" href="../Guest/events.html">Events</a> page.</li>
+      <li>See event details by clicking on any event (<a class="link-hover" href="../Guest/event_details.html">Event Details</a> page; registration requires login).</li>
+      <li>Login as a <b>student, organiser, or admin</b> via the <a class="link-hover" href="../Guest/login.html">Login</a> page.</li>
+    </ul>
+
+    <h2>For Students</h2>
+    <ul>
+      <li>After login, view your dashboard on the <a class="link-hover" href="student_home.html">Student Home</a> page.</li>
+      <li>View upcoming events on the <a class="link-hover" href="student_events.html">Upcoming Events</a> page and register for events of your interest.</li>
+      <li>See details and register from <a class="link-hover" href="student_event_details.html">Event Details</a>, or fill the <a href="student_register.html">Registration</a> form.</li>
+      <li>Check events you have registered for in <a class="link-hover" href="student_myevents.html">My Events</a>.</li>
+      <li>View details or cancel from <a class="link-hover" href="student_event_details_registered.html">Registered Event Details</a>.</li>
+    </ul>
+
+    <h2>For Organisers</h2>
+    <ul>
+      <li>Login to your organiser account to access the <a class="link-hover" href="organiser_home.html">Organiser Dashboard</a>.</li>
+      <li>Add new events with <a class="link-hover" href="organiser_addevent.html">Add Event</a>.</li>
+      <li>See a list of all your events in <a class="link-hover" href="organiser_myevents.html">My Events</a>.</li>
+      <li>View or edit event details on <a class="link-hover" href="organiser_event_details.html">Event Details</a> and <a href="organiser_edit_event.html">Edit Event</a>.</li>
+    </ul>
+
+    <h2>Need More Help?</h2>
+    <p>
+      If you need assistance, contact your group leader or refer to the project documentation.<br>
+      For technical issues, please reach out to your system administrator.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 University of Colombo. All rights reserved.</p>
+    <p>Email: info@ucsc.cmb.ac.lk | Phone: +94 11 2581245</p>
+    <p><a href="index.html">Home</a> | <a href="events.html">Events</a> | <a href="help.html">Help</a> | <a href="login.html">Login</a></p>
+  </footer>
+</body>
+</html>

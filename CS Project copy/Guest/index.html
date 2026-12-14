@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>University of Colombo Event Management System</title>
+  <style>
+    /* Reset */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* Navbar */
+    header {
+      background: #004080;
+      color: #fff;
+      padding: 10px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+    }
+
+    .header-right {
+      margin-right: 20px;
+    }
+    .header-left img {
+      width: 60px;
+      height: auto;
+      
+    }
+
+    .header-left h1 {
+      font-size: 22px;
+      margin-left: 20px;
+      
+    }
+    .header-right nav ul{
+      list-style: none;
+      font-size: 15px;
+      display: flex;
+      gap: 45px;
+    } 
+      
+
+    nav a { color: #fff; font-weight: bold; }
+
+    nav a:hover { text-decoration: underline; }
+
+    /* Hero */
+    .hero {
+      background: url("../Images/hero.png") center/cover no-repeat;
+      color: #ffffff;
+      padding: 150px 100px;
+      
+      align-items: center;
+      min-height: 400px;
+    }
+
+    .hero-text {
+      max-width: 500px;
+      color: #fff;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 50px;
+      margin-bottom: 15px;
+      color: #ffffff;
+
+    }
+
+    .hero p {
+      
+      margin-bottom: 20px;
+      font-size: 18px; 
+
+    }
+
+    .hero .btn {
+      background: #ff6600;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 5px;
+      transition: background 0.5s;
+    }
+
+    .hero .btn:hover { background: #0ea1ce; }
+
+    /* Section */
+    section {
+      padding: 50px 40px;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 26px;
+      color: #004080;
+    }
+
+    /* Events */
+    .events {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .event-card {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #fff;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .event-card img { width: 100%; height: 150px; object-fit: cover; }
+    .event-card h3 { padding: 10px; font-size: 18px; }
+    .event-card p { padding: 0 10px 10px; font-size: 14px; color: #666; }
+    .event-card button {
+      margin: 0 10px 15px;
+      padding: 8px 15px;
+      background: #004080;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .event-card button:hover { background: #003060; }
+
+    .see-all {
+      display: block;
+      margin: 20px auto 0;
+      padding: 10px 20px;
+      background: #ff6600;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    /* About */
+    .about p {
+      max-width: 900px;
+      margin: 10px auto;
+      font-size: 16px;
+      text-align: justify;  
+      text-align-last: center;
+    }
+
+    /* Features */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .feature-card {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .feature-card span { font-size: 30px; display: block; margin-bottom: 10px; }
+    
+    .feature-card img {
+      width: 50px;
+      height: 50px;
+      margin-bottom: 10px;
+    }
+    /* Partners */
+    .partners-logos {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .partners-logos img {
+      width: 100px;
+      height: auto;
+      filter: grayscale(40%);
+      transition: 0.3s;
+    }
+    .partners-logos img:hover { filter: grayscale(0%); }
+
+    /* Footer */
+    footer {
+      background: #004080;
+      color: #fff;
+      padding: 20px 40px;
+      text-align: center;
+    }
+
+    footer p { margin: 5px 0; font-size: 14px; }
+    footer a { color: #ffcc00; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <div class="header-left"><img src="../Images/uoc.png" alt="logo-uoc">
+      <h1>University of Colombo Event Management System</h1>
+    </div>
+    <div class="header-right">
+      <nav>
+       <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="help.html">Help</a></li>
+        <li><a href="login.html">Login</a></li>
+       </ul>
+      </nav>
+    </div>
+    
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Your Gateway to <br>Every College Event</h2>
+      <p>Stay updated. Stay connected. Never miss an event again.</p>
+      <a href="login.html" class="btn">Login</a>
+    </div>
+  </section>
+
+  <!-- Events -->
+  <section>
+    <h2>Upcoming Events</h2>
+    <div class="events">
+      <div class="event-card">
+        <img src="../Images/img1.jpg" alt="Event">
+        <h3>Science Fair 2025</h3>
+        <p>Date: 20th August 2025</p>
+        <button><a href="event_details.html">View Details</a></button>
+      </div>
+      <div class="event-card">
+        <img src="../Images/img1.jpg" alt="Event">
+        <h3>Sports Meet</h3>
+        <p>Date: 25th August 2025</p>
+        <button><a href="event_details.html">View Details</a></button>
+      </div>
+      <div class="event-card">
+        <img src="../Images/img1.jpg" alt="Event">
+        <h3>Freshers’ Welcome</h3>
+        <p>Date: 1st September 2025</p>
+        <button><a href="event_details.html">View Details</a></button>
+      </div>
+    </div>
+    <button class="see-all"><a href="events.html">See All</a></button>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <h2>About the System</h2>
+    <p>This platform makes it effortless for students to discover and register for all university events, ensuring they never miss out on exciting activities. At the same time, organizers can easily create, manage, and update events in real-time, streamlining the entire event management process. Whether it’s workshops, competitions, or social gatherings, This system brings the campus community together in one centralized hub..</p>
+  </section>
+  </section>
+
+  <!-- Features -->
+  <section>
+    <h2>Why Use This System?</h2>
+    <div class="features">
+      <div class="feature-card">
+        <img src="../Images/icon1.png" alt="">
+        <h3>For Students</h3>
+        <p>Register & track your events.</p>
+      </div>
+      <div class="feature-card">
+        <img src="../Images/icon2.png" alt=""> 
+        <h3>For Organizers</h3>
+        <p>Create and edit events easily.</p>
+      </div>
+      <div class="feature-card">
+        <img src="../Images/icon3.png" alt="">
+        <h3>Real-Time Updates</h3>
+        <p>Stay connected with the latest events.</p>
+      </div>
+      <div class="feature-card">
+        <img src="../Images/icon4.png" alt="">
+        <h3>Centralized Management</h3>
+        <p>One system for everything.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section>
+    <h2>In Collaboration With Student Clubs</h2>
+    <div class="partners-logos">
+      <img src="../Images/club1.png" alt="Club 1">
+      <img src="../Images/club2.png" alt="Club 2">
+      <img src="../Images/club1.png" alt="Club 3">
+      <img src="../Images/club2.png" alt="Club 4">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 University of Colombo. All rights reserved.</p>
+    <p>Email: info@ucsc.cmb.ac.lk | Phone: +94 11 2581245</p>
+    <p><a href="index.html">Home</a> | <a href="events.html">Events</a> | <a href="help.html">Help</a> | <a href="login.html">Login</a></p>
+  </footer>
+</body>
+</html>
